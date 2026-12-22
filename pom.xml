@@ -28,7 +28,7 @@
 
     <http4k.version>6.61.0.0</http4k.version>
     <kotlinx-serialization.version>1.13.0</kotlinx-serialization.version>
-    <liflig-logging.version>3.20261123.103840</liflig-logging.version>
+    <liflig-logging.version>3.20261214.120629</liflig-logging.version>
     <liflig-public-exception.version>2.20261123.104009</liflig-public-exception.version>
     <slf4j.version>2.0.20</slf4j.version>
 
